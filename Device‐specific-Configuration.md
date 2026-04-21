@@ -4,7 +4,7 @@ devices. See [configuration docs] for all available options.
 
 To contribute configurations for new devices, please open an issue.
 
-[configuration docs]: ./docs/config.md
+[configuration docs]: https://github.com/catacombing/epitaph/blob/master/docs/config.md
 
 ### Fairphone 5
 
